@@ -141,6 +141,8 @@ func main() {
 		// try to resolve the coords of as many points as you can a la part 1
 		// propagate those findings around according to the CONGRUENT relations
 		// repeat until something happens
+		// this doesn't quite work, long chains of congruences will not propagate
+		// one idea might be to collapse the chains of congruences before doing this
 
 		for p, line := range lookup {
 			_, ok := coords[p]
